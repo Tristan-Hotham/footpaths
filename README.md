@@ -2,7 +2,7 @@
 
 ## Which figures to use
 
-The article and [interactive map](https://maps.tristanhotham.com/footpaths/) describe the October 2026 study. Here, data/lad.json and results preserve the original map and figures. For the revised inputs and runnable code, download [the full archive](https://doi.org/10.5281/zenodo.23736297). Inside its ZIP, original-results holds the earlier tables and results holds the rerun. The earlier Buckinghamshire section file is excluded.
+The article and [interactive map](https://maps.tristanhotham.com/footpaths/) describe the October 2026 study. Here, data/lad.json and results preserve the original map and figures. Download [the revised inputs and runnable code in one ZIP](Footpath-Capital-revised.zip) or use the [Zenodo archive](https://doi.org/10.5281/zenodo.23736297). The [original illustration](original-results/footpath_capital_of_britain.png) accompanies the original findings. Inside the ZIP, original-results holds the earlier tables and results holds the rerun. The earlier Buckinghamshire section file is excluded.
 
 | Measure | October study | Revised calculation |
 | --- | ---: | ---: |
